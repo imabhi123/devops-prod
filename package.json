@@ -1,0 +1,21 @@
+{
+  "name": "devops-prod",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imabhi123/devops-prod.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/imabhi123/devops-prod/issues"
+  },
+  "homepage": "https://github.com/imabhi123/devops-prod#readme"
+}
